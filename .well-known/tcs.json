@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "oklch-studio",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "design",
+  "tags": [
+    "design",
+    "color",
+    "oklch",
+    "palette",
+    "contrast",
+    "accessibility"
+  ],
+  "suggestedName": "oklch-studio",
+  "name": {
+    "ja": "OKLCH Studio",
+    "en": "OKLCH Studio"
+  },
+  "description": {
+    "ja": "OKLCH・Display P3 の広色域ガマットマップ上で知覚的に均一なカラーパレットを生成し、WCAG 2.1 と APCA コントラスト比を検証して CSS / Tailwind / JSON トークンへ書き出せるオープンソーススタジオです。",
+    "en": "An open-source OKLCH & Display P3 color palette generator and WCAG 2.1 / APCA contrast studio powered by colorjs.io, with 2D gamut visualization, 11-step perceptual scales, and CSS/Tailwind/JSON token export."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "deploy/takoform-edge-v1/icon.svg"
+}
